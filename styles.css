@@ -37,7 +37,13 @@ h3{font-size:16px;font-weight:650;line-height:1.5;margin:0 0 7px;letter-spacing:
 .authors{font-size:12.5px;line-height:1.75;margin:0;color:#576373}.authors strong{color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-color:#bcc6d1}
 .paper-description{font-size:12.5px;color:var(--muted);line-height:1.65;margin:9px 0}
 .paper-links{display:flex;flex-wrap:wrap;gap:0;font-size:12px;line-height:1.5}.paper-links a+a:before{content:"/";color:#bac4ce;padding:0 11px;display:inline-block}.paper-links a{padding:3px 0;white-space:nowrap}
-.github-stars{display:inline-block;margin-left:3px;padding:0 5px;border:1px solid #d5d8dd;border-radius:4px;background:#f1f2f4;color:#4f5965;font-size:11px;line-height:1.55;font-weight:600;font-variant-numeric:tabular-nums;vertical-align:baseline}
+.github-stars{display:inline-flex;gap:5px;margin-left:3px;vertical-align:middle;color:#333;font:700 11px/18px Arial,sans-serif;font-variant-numeric:tabular-nums}
+.github-star-label,.github-star-count{border:1px solid #d5d5d5;border-radius:3px;background:#fafafa;padding:0 5px}
+.github-star-label{display:inline-flex;align-items:center;gap:4px;background:linear-gradient(#fcfcfc,#e4e4e4);text-shadow:0 1px #fff}
+.github-star-label::before{content:"";width:14px;height:14px;background:url(assets/github.svg) center/contain no-repeat}
+.github-star-count{position:relative}
+.github-star-count::before{content:"";position:absolute;left:-4px;top:6px;width:5px;height:5px;background:inherit;border:solid #d5d5d5;border-width:0 0 1px 1px;transform:rotate(45deg)}
+@media(max-width:640px){.paper-links a+a:before{padding:0 7px}}
 .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 footer{margin-top:41px;border-top:1px solid var(--line);padding:24px 0 30px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:10px;color:var(--muted)}footer a{color:var(--muted)}
 .skip-link{position:absolute;left:16px;top:-70px;background:#fff;padding:10px 16px;z-index:2}.skip-link:focus{top:10px}
