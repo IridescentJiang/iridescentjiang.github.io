@@ -77,3 +77,5 @@ footer{margin-top:41px;border-top:1px solid var(--line);padding:24px 0 30px;disp
 
 .paper-image-stack{flex-direction:column;gap:8px}
 .paper-image-stack img{height:auto}
+.skydive-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;align-content:center}
+.skydive-gallery img{height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:2px}
